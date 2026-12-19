@@ -79,7 +79,7 @@ LabelLens AI addresses this challenge by simplifying food-label information and 
 - **Vercel** – Frontend deployment
 - **Render** – Backend deployment
 
-## Future Enhancements
+## Future Scope
 
 - Personalized user accounts and dietary profiles.
 - Improved allergy and dietary restriction management.
